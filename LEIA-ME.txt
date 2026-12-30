@@ -1,0 +1,19 @@
+KIWIFY MONEY — PWA EDUCACIONAL
+
+Este pacote transforma o simulador em um site instalável (PWA).
+
+PUBLICAÇÃO GRATUITA NO NETLIFY:
+1. Extraia todos os arquivos deste ZIP mantendo a estrutura de pastas.
+2. Acesse https://app.netlify.com/drop no navegador.
+3. Envie a pasta kiwify-money-pwa (ou arraste o conteúdo dela, incluindo index.html, manifest.webmanifest, sw.js e a pasta icons).
+4. Aguarde o Netlify criar um endereço HTTPS.
+5. Abra esse endereço no Chrome do Android.
+6. Toque em ⋮ e escolha "Instalar app" ou "Adicionar à tela inicial".
+
+NOTAS:
+- O saldo e os dados são fictícios e ficam salvos localmente no navegador/aparelho.
+- A versão PWA começa com saldo R$ 0,00 em um armazenamento novo.
+- Vendas automáticas acontecem a cada 15 segundos enquanto o app está aberto.
+- Não há pagamentos reais, conexão bancária ou vendas verdadeiras.
+- Não é um produto oficial da Kiwify.
+- Se atualizar a página, os dados salvos no mesmo navegador continuam lá.
